@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_add"
+        android:icon="@drawable/ic_add"
+        android:title="Add"
+        app:showAsAction="ifRoom"
+        app:iconTint="@color/black"/>
+
+    <item
+        android:id="@+id/menu_notifications"
+        android:icon="@drawable/ic_notification_1"
+        android:title="Notifications"
+        app:showAsAction="ifRoom"
+        app:iconTint="@color/black"/>
+
+    <item
+        android:id="@+id/menu_profile"
+        android:title="Profile"
+        app:showAsAction="ifRoom"
+        app:actionLayout="@layout/menu_action_profile_image" />
+</menu>

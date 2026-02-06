@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.chip.Chip xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Trekking"
+    android:id="@+id/categoryChip"
+    android:layout_marginLeft="20dp"
+    app:chipCornerRadius="16dp"
+    android:textColor="@color/white"
+    app:chipBackgroundColor="@color/lGreen"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:textSize="14sp"
+    app:checkedIconEnabled="false"
+    app:rippleColor="@color/colorPrimary" />

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pGreen">#4C7240</color>
+    <color name="lGreen">#91964C</color>
+    <color name="tt">#A2B9A0</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="cream">#F4F3ED</color>
+
+    <color name="status_bar_color_light">#FFFFFF</color>   <!-- Example Light Theme -->
+    <color name="status_bar_color_dark">#1A1A1A</color>   <!-- Example Dark Theme -->
+
+    <color name="colorPrimary">#4C7240</color>
+    <color name="colorPrimaryDark">#3A5B32</color>
+    <color name="colorAccent">#A2B9A0</color>
+    <color name="backgroundMain">#F4F4ED</color>
+    <color name="textPrimary">#222222</color>
+    <color name="textSecondary">#666666</color>
+    <color name="shadowColor">#33000000</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="icon_blue">#007AFF</color> <color name="divider_light">#E0E0E0</color>
+    <color name="red_danger">#D32F2F</color>
+
+
+<!--    <color name="cream">#F5F5DC</color>-->
+    <color name="dark_green">#558B2F</color>
+    <color name="dark_gray">#616161</color>
+
+    <color name="header_blue">#3F51B5</color>
+    <color name="light_gray_bg">#F8F9FA</color>
+    <color name="text_muted">#757575</color>
+    <color name="accent_yellow">#FFC107</color>
+    <color name="light_blue_tag">#E3F2FD</color>
+    <color name="text_blue_tag">#2196F3</color>
+</resources>

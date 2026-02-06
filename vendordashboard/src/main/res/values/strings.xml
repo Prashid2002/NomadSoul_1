@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Vendor Dashboard</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="your_property_has_been_successfully_submitted_for_compliance_review_our_verification_team_will_complete_the_assessment_within_a_7_day_window_and_notify_you_of_the_final_approval_status">Your property has been successfully submitted for compliance review. Our verification team will complete the assessment within a 7-day window and notify you of the final approval status.</string>
+
+    <string-array name="countries_array">
+        <item>United States</item>
+        <item>Canada</item>
+        <item>United Kingdom</item>
+        <item>Australia</item>
+        <item>India</item>
+    </string-array>
+
+
+    <string-array name="refund_options">
+        <item>Fully refundable</item>
+        <item>Partially refundable</item>
+        <item>Non-refundable</item>
+    </string-array>
+
+    <string-array name="cancellation_policies">
+        <item>Flexible (full refund up to 24 hrs)</item>
+        <item>Moderate (50% refund up to 7 days)</item>
+        <item>Strict (no refund)</item>
+    </string-array>
+
+</resources>

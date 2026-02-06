@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp"
+    android:background="@color/white">
+
+   <!-- Illustration -->
+   <ImageView
+       android:id="@+id/imgOnboarding"
+       android:layout_width="500dp"
+       android:layout_height="380dp"
+       android:src="@drawable/onb1"
+       android:scaleType="fitCenter"
+       android:layout_marginTop="0dp" />
+
+   <!-- Title -->
+   <TextView
+       android:id="@+id/txtTitle"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Your Next Thrill Awaits"
+       android:textSize="24sp"
+       android:textStyle="bold"
+       android:textColor="@color/black"
+       android:gravity="center"
+       android:layout_marginTop="34dp" />
+
+   <!-- Description -->
+   <TextView
+       android:id="@+id/txtDescription"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:text="Whether it’s rivers, mountains, or skies — choose your vibe, and let the adventure begin!"
+       android:textSize="16sp"
+       android:textColor="#777777"
+       android:gravity="center"
+       android:layout_marginTop="12dp" />
+
+   <!-- Spacer for indicators -->
+   <Space
+       android:layout_width="match_parent"
+       android:layout_height="24dp" />
+
+   <!-- Continue Button -->
+   <Button
+       android:id="@+id/btnContinue"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:backgroundTint="#8A9A5B"
+       android:text="Continue"
+       android:textColor="@color/white"
+       android:textStyle="bold"
+       android:layout_marginTop="20dp"
+       android:padding="12dp" />
+
+</LinearLayout>

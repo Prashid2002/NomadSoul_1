@@ -1,0 +1,49 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NomadSoul" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/pGreen</item>
+        <item name="colorPrimaryVariant">@color/lGreen</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- ✅ Status Bar Color -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/pGreen</item>
+
+        <!-- ✅ Dark or Light Status Bar Icons -->
+        <item name="android:windowLightStatusBar">true</item> <!-- Use true for dark icons -->
+    </style>
+
+    <style name="Theme.NomadSoul" parent="Base.Theme.NomadSoul" />
+    <style name="ShapeAppearanceOverlay.App.CornerSize10Percent" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10%</item>
+    </style>
+
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/header_blue</item>
+        <item name="colorPrimaryDark">@color/header_blue</item>
+        <item name="colorAccent">@color/accent_yellow</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.UserHeaderRounded" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeBottomLeft">40dp</item>
+        <item name="cornerSizeBottomRight">40dp</item>
+        <item name="cornerSizeTopLeft">0dp</item>
+        <item name="cornerSizeTopRight">0dp</item>
+    </style>
+
+    <style name="ProfileOptionItem" parent="Widget.AppCompat.TextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="drawableTint">@color/icon_blue</item>
+    </style>
+</resources>

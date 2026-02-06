@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="16dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/ivStayImageLarge"
+            android:layout_width="0dp"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/a2"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <ImageView
+            android:id="@+id/ivFavorite"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="12dp"
+            android:padding="8dp"
+            android:src="@drawable/ic_heart"
+            app:tint="@color/white"
+            android:background="@drawable/black_alpha_circle"
+            app:layout_constraintTop_toTopOf="@id/ivStayImageLarge"
+            app:layout_constraintEnd_toEndOf="@id/ivStayImageLarge"/>
+
+        <TextView
+            android:id="@+id/tvStayTitleLarge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:textColor="@color/textPrimary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/ivStayImageLarge"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="The Mountain Hideaway" />
+
+        <ImageView
+            android:id="@+id/ivStarLarge"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginTop="6dp"
+            android:src="@drawable/ic_star"
+            app:layout_constraintTop_toBottomOf="@id/tvStayTitleLarge"
+            app:layout_constraintStart_toStartOf="@id/tvStayTitleLarge"
+            app:tint="#FFEB3B" />
+
+        <TextView
+            android:id="@+id/tvRatingLarge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:textColor="@color/textPrimary"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/ivStarLarge"
+            app:layout_constraintTop_toTopOf="@id/ivStarLarge"
+            app:layout_constraintBottom_toBottomOf="@id/ivStarLarge"
+            tools:text="4.92" />
+
+        <TextView
+            android:id="@+id/tvReviews"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toEndOf="@id/tvRatingLarge"
+            app:layout_constraintTop_toTopOf="@id/tvRatingLarge"
+            app:layout_constraintBottom_toBottomOf="@id/tvRatingLarge"
+            tools:text="(128 reviews)" />
+
+        <TextView
+            android:id="@+id/tvLocationDistance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toEndOf="@id/tvReviews"
+            app:layout_constraintTop_toTopOf="@id/tvReviews"
+            app:layout_constraintBottom_toBottomOf="@id/tvReviews"
+            tools:text="Munduk, Bali • 5km away" />
+
+
+        <TextView
+            android:id="@+id/tvAvailability"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintTop_toBottomOf="@id/ivStarLarge"
+            app:layout_constraintStart_toStartOf="@id/tvStayTitleLarge"
+            app:layout_constraintEnd_toEndOf="@id/tvStayTitleLarge"
+            tools:text="Available for your selected date" />
+
+
+        <TextView
+            android:id="@+id/tvPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="16dp"
+            android:textColor="@color/textPrimary"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/tvAvailability"
+            app:layout_constraintStart_toStartOf="@id/tvStayTitleLarge"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:text="$145" />
+
+        <TextView
+            android:id="@+id/tvPerNight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text=""
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            app:layout_constraintStart_toEndOf="@id/tvPrice"
+            app:layout_constraintBaseline_toBaselineOf="@id/tvPrice"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

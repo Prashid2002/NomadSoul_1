@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "580452221993",
+    "project_id": "nomadsoul-87d03",
+    "storage_bucket": "nomadsoul-87d03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580452221993:android:37202ed2ed0a6a47188838",
+        "android_client_info": {
+          "package_name": "com.example.nomadsoul"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNQU_46KfVDB_NvBxiYKi0XNpRaPsqTgM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NomadSoul" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/pGreen</item>
+        <item name="colorPrimaryVariant">@color/lGreen</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- ✅ Status Bar Color -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/colorPrimary</item>
+
+        <!-- ✅ Dark or Light Status Bar Icons -->
+        <item name="android:windowLightStatusBar">true</item> <!-- Use true for dark icons -->
+    </style>
+
+    <style name="Theme.NomadSoul" parent="Base.Theme.NomadSoul" />
+
+</resources>
